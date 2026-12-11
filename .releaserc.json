@@ -110,20 +110,12 @@
             "label": "macOS — Nebula Clock (Intel)"
           },
           {
-            "path": "artifacts/**/*.AppImage",
-            "label": "Linux — Nebula Clock (AppImage)"
-          },
-          {
             "path": "artifacts/**/*-arm64.zip",
             "label": "macOS — auto-update archive (Apple Silicon)"
           },
           {
             "path": "artifacts/**/*-x64.zip",
             "label": "macOS — auto-update archive (Intel)"
-          },
-          {
-            "path": "artifacts/**/*.deb",
-            "label": "Linux — Nebula Clock (Debian/Ubuntu)"
           },
           {
             "path": "artifacts/**/*.blockmap"
